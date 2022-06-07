@@ -23,8 +23,8 @@
 11. [Pruebas][Pruebas]
 12. [Conclusión][Conclusión]
 
-  [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
-  [portada]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada
+  [home]: https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/wiki
+  [portada]: https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/wiki/Portada
   [índice]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/%C3%8DNDICE
   [Lista de ilustraciones]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Ilustraciones
   [Lista de tablas]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Tablas
