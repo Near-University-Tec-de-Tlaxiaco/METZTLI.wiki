@@ -7,5 +7,3 @@ Si deseas obtener más datos y ver detalles de cada especificación puedes echar
 
 <p align="center">
   <img src="https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/METZLI-2.png" width="50%"/>
-<img src="https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/Check.png" width="100%"/>
-</p>
