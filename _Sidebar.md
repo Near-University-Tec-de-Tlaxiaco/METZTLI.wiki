@@ -20,7 +20,7 @@
 1. [Diagramas de clases][Diagramas de clases]
 2. [Metodología de Desarrollo][Metodología de Desarrollo]
 * [Diseño de mockup][Diseño de mockup]
-* [Codificación de contrato] [Codificación de contrato]
+* [Codificación de contrato][Codificación de contrato]
 * [Pruebas][Pruebas]
 3. [Conclusión][Conclusión]
 
