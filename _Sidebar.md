@@ -1,0 +1,48 @@
+# My menu
+* [Home][home]
+* [Portada][portada]
+* [Índice][índice]
+* [Lista de ilustraciones][lista de ilustraciones]
+* [Lista de tablas][Lista de tablas]
+1. [introducción][introducción]
+2. [Participantes del proyecto][Participantes del proyecto]
+3. [Descripción del sistema][Descripción del sistema]
+4. [Objetivos del sistema][Objetivos del sistema]
+5. [Catálogos de requisitos del sistema][Catálogos de requisitos del sistema]
+>* 5.1 [Requisitos de Almacenamiento de información][Requisitos de Almacenamiento de información]
+>* 5.2 [Requisitos Funcionales][Requisitos Funcionales]
+>* 5.3 [Diagramas de caso de uso][Diagramas de caso de uso]
+>* 5.2.2 [Definición de actores][Definición de actores]
+>* 5.2.3 [Casos de uso del sistema][Casos de uso del sistema]
+>* 5.4 [Requisitos no funcionales][Requisitos no funcionales]
+6. [Matriz de rastreabilidad Objetivos/ Requisitos][Matriz de rastreabilidad Objetivos/ Requisitos]
+7. [Diagramas de clases][Diagramas de clases]
+8. [Metodología de Desarrollo][Metodología de Desarrollo]
+9. [Diseño de mockup][Diseño de mockup]
+10. [Codificación de contrato] [Codificación de contrato]
+11. [Pruebas][Pruebas]
+12. [Conclusión][Conclusión]
+
+  [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
+  [portada]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada
+  [índice]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/%C3%8DNDICE
+  [Lista de ilustraciones]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Ilustraciones
+  [Lista de tablas]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Tablas
+  [introducción]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Introducci%C3%B3n
+  [Participantes del proyecto]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Participantes-Del-Proyecto
+  [Descripción del sistema]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Descripci%C3%B3n-Del-Sistema
+  [Objetivos del sistema]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Objetivos-del-Sistema
+  [Catálogos de requisitos del sistema]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Cat%C3%A1logos-de-requisitos-del-sistema
+  [Requisitos de Almacenamiento de información]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/5.1-Requisitos-De-Almacenamiento-De-Informaci%C3%B3n
+  [Requisitos Funcionales]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Requisitos-Funcionales
+  [Diagramas de caso de uso]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Diagramas-De-Caso-De-Uso
+  [Definición de actores]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Definici%C3%B3n-De-Actores
+  [Casos de uso del sistema]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Casos-De-Uso-Del-Sistema
+  [Requisitos no funcionales]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Requisitos-No-Funcionales
+  [Matriz de rastreabilidad Objetivos/ Requisitos]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Matriz-De-Rastreabilidad-Objetivos---Requisitos
+ [Diagramas de clases]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Diagrama-de-clases
+ [Metodología de Desarrollo]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Metodolog%C3%ADa-de-Desarrollo
+ [Diseño de mockup]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Dise%C3%B1o-de-mockup
+ [Codificación de contrato]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Codificaci%C3%B3n-de-contrato
+ [Pruebas]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Pruebas
+ [Conclusión]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Conclusi%C3%B3n
