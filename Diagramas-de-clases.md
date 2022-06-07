@@ -1,1 +1,1 @@
-gf
+https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/diagrama%20de%20clases.png
