@@ -8,7 +8,7 @@ podrá dar cuenta que ya ha sido registrado dentro de nuestra plataforma.
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/5.png)
 
 
-En esta pantalla apareceránvarias opciones para que el usuario escoja la que más le convenga
+En esta pantalla aparecerán varias opciones para que el usuario escoja la que más le convenga
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/2.png)
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/6.png)
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/7.png)
