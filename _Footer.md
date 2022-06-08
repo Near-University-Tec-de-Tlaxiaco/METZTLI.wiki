@@ -1,1 +1,0 @@
-https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/2.png
