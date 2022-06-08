@@ -2,6 +2,9 @@
 una vez hecho eso lo mandara a la pantalla siguiente en donde el usuario se
 podrá dar cuenta que ya ha sido registrado dentro de nuestra plataforma.
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/1.png)
+Al ejecutarlo, la primera ventana es la que se observa en la imagen, en la cual se
+empezara con el inicio de para empezar a crear la cuenta
+
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/3.png)
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/4.png)
