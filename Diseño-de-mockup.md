@@ -28,6 +28,11 @@ MAS BUSCADO
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/9.png)
 
+OFERTAS DEL DIA 
+
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/10.png)
+
+ROPA
+
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/11.png)
