@@ -19,7 +19,15 @@ DECORACION
 COCINA
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/7.png)
+
+DIVERCION
+
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/8.png)
+
+MAS BUSCADO
+
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/9.png)
+
+
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/10.png)
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/11.png)
