@@ -7,6 +7,8 @@ empezara con el inicio de para empezar a crear la cuenta
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/3.png)
 
+Se procede a verificar con que vamos a vincular nuestra cuenta.
+
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/4.png)
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/5.png)
 
