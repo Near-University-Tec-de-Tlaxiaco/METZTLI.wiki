@@ -12,11 +12,11 @@ que tiene nuestra maqueta. De las cuales tiene ofertas, productos de cocina,
 decoración, ropa, juguetes y lo más buscado
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/2.png)
 
-COCINA
+
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/6.png)
 
-
+COCINA
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/7.png)
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/8.png)
