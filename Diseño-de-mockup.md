@@ -62,7 +62,7 @@ decoración, ropa, juguetes y lo más buscado.
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup7.png)
 
  * ### DECORACIÓN  
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup6.png
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup6.png)
 
  * ### DIVESIÓN
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup8.png)
