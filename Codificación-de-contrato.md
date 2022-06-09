@@ -13,7 +13,7 @@ Instalamos Ubuntu en nuestra maquina Windows para poder tener acceso a su consol
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/4.png)
 
 4. Instalamos Yarn, con ayuda de la consola de Ubuntu, ejecutando el siguiente comando.
-* *sudo npm install -g yarn
+* * sudo npm install -g yarn
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/5.png)
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/6.png)
@@ -30,4 +30,30 @@ Instalamos Ubuntu en nuestra maquina Windows para poder tener acceso a su consol
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/9.png)
 
 * ###  CODIFICACION 
+1.  Creamos un nuevo proyecto en nuestro editor de código favorito 
 
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/10.png)
+
+2. Para iniciar creamos una carpeta la cual la podemos nombrar como gustemos, en nuestro caso vamos a nombrar nuestra carpeta como “assembly” para hacer referencia a nuestro código.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/11.png)
+
+3. Creación de nuestro archivo tipo .JSON: Este archivo de configuración proporciona opciones y configuraciones de CLI para AssemblyScript. 
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/12.png)
+
+4. Cuerpo de nuestro JSON para compilar con CLI
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/13.png)
+
+5. Creamos ahora un archivo JSON pero dentro de nuestra carpeta de trabajo, mejor dicho, dentro de nuestra carpeta donde tendremos el código.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/14.png)
+
+6. Este archivo tiene como objetivo especificar las opciones del compilador y los archivos de nivel raíz que son necesarios para compilar proyectos de TypeScript.assemblyassembly/tsconfig.json
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/15.png)
+
+7. Creamos en nuestro directorio el archivo as_types.d.ts que se utiliza para definir los tipos que se utilizaran en nuestro proyecto.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/16.png)
