@@ -121,6 +121,7 @@ Importamos la clase
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/29.png)
 
 21. Creamos un nuevo archivo con el nombre de controller con extensión .ts, dentro de este archivo tendremos los métodos correspondientes para realizar las operaciones pertinentes.
+
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/30.png)
 
 22. Importamos los archivos que acabamos de crear para hacer uso de ellos, en las siguientes líneas de código se muestra.
