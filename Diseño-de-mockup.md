@@ -11,7 +11,7 @@ empezara con el inicio de para empezar a crear la cuenta
 
 Se procede a verificar con que vamos a vincular nuestra cuenta.
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup2.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup4.png)
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup3.png)
 
 Después de habernos registrado podremos observar un menú con las artesanías
@@ -21,7 +21,7 @@ decoración, ropa, juguetes y lo más buscado
 
 * ### DECORACIÓN
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup4.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup2.png)
 
 * ### COCINA
 
