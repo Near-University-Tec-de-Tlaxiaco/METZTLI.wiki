@@ -31,7 +31,7 @@ Instalamos Ubuntu en nuestra maquina Windows para poder tener acceso a su consol
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/9.png)
 
-* ###  CODIFICACION 
+* ###  CODIFICACIÓN 
 1.  Creamos un nuevo proyecto en nuestro editor de código favorito 
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/10.png)
@@ -92,4 +92,88 @@ Importamos la clase
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/22.png)
 
-14. 
+14. Las siguientes líneas de código le asignando el valor introducido a un objeto Product y lo retorna. 
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/23.png)
+
+15. Algo que tenemos que asignar a nuestra clase es la siguiente anotación: [.@NearBindGen](mailto:.@NearBindGen), esto hace que nuestra clase sea realizable para que se pueda persistir en el nivel de la cadena de bloques.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/24.png)
+
+16. productsStorage` - es una estructura de datos clave-valor que los vendedores utilizan para almacenar productos. Almacenamos en una estructura Map<clave, valor> la lista de productos pensando en una mayor facilidad de manejo de los datos.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/25.png)
+
+17. Creamos la clase cliente.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/26.png)
+
+18. Creamos un método para asignar los valores de un cliente, cargar los atributos.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/27.png)
+
+19. Poblamos los campos y retornamos el objeto Client
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/28.png)
+
+20. `productsStorage` - es una estructura de datos clave-valor que los vendedores utilizan para almacenar clientes. Almacenamos en una estructura Map<clave, valor> la lista de productos pensando en una mayor facilidad de manejo de los datos. En este caso retornamos la lista de los clientes 
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/29.png)
+
+21. Creamos un nuevo archivo con el nombre de controller con extensión .ts, dentro de este archivo tendremos los métodos correspondientes para realizar las operaciones pertinentes.
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/30.png)
+
+22. Importamos los archivos que acabamos de crear para hacer uso de ellos, en las siguientes líneas de código se muestra.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/31.png)
+
+* ### MÉTODOS DE PRODUCTOS 
+1. Creamos una función para obtener un producto en base al ID, si lo encuentra lo retorna, pasamos como parámetro el ID del producto que deseamos encontrar
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/32.png)
+
+* Creamos las funciones pertinentes para el correcto funcionamiento, creamos una función para comprar un producto con el ID.
+
+2. En el siguiente método, primero obtenemos el producto, le pasamos como parámetro del Producto y el resultado lo almacenamos en un Objeto de tipo Product, después con un condicional IF verificamos si encontró el producto o no, si el producto es NULL quiere decir que no lo encontró y mandamos un mensaje de error.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/33.png)
+
+3. Con otro condicional verificamos si el pago corresponde con el precio del producto.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/34.png)
+
+4. Por ultimo si todo está correcto, realizamos el depósito de coins al propietario del producto.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/35.png)
+
+5. Método para agregar un producto a nuestra lista de inventario, este método recibe como parámetro un Objeto de tipo Product
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/36.png)
+
+6. Creamos un storedProduct el cual es un objeto que consiste en almacenar la respuesta de la búsqueda en nuestro mapa de Products y verificar si se encuentra ya ese producto que intentamos agregar al inventario.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/37.png)
+
+7. Con un condicional verificamos si se encuentra ese producto o no dentro de nuestro Map, en este caso, si el objeto es diferente a NULL es porque ya se encuentra un producto similar al que deseamos agregar, si entra al condicional mandamos un mensaje de Error.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/38.png)
+
+8. Si en dado caso nuestro producto que intentamos agregar al inventario no existe, procedemos a agregarlo a nuestra BlockChain.
+
+
+9. Por ultimo para nuestros productos creamos un método que nos retorna un arreglo con todos sus productos, esto con el fin de poder obtener con un solo método los productos y así en un futuro en el FrontEnd consumirlos.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
