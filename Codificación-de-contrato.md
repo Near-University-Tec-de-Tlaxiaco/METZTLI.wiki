@@ -22,3 +22,9 @@ Instalamos Ubuntu en nuestra maquina Windows para poder tener acceso a su consol
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/7.png)
 
+6. Instalamos la siguiente herramienta en nuestro Visual Studio Code 
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/8.png)
+7. Instalamos el plugin para poder trabajar con WebAssembly en Visual Studio Code 
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/9.png)
