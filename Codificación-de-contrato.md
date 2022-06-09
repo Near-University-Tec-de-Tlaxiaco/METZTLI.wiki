@@ -7,3 +7,10 @@ Instalamos Ubuntu en nuestra maquina Windows para poder tener acceso a su consol
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/3.png)
 3. Un dato que debemos tener en cuenta es que debemos tener instalado el gestor de paquetes NPM, para instalarlo solo debemos ejecutar el siguiente comando: sudo apt install nodejs
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/4.png)
+4. Instalamos Yarn, con ayuda de la consola de Ubuntu, ejecutando el siguiente comando.
+* *sudo npm install -g yarn
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/5.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/6.png)
+5. Instalamos NEAR-CLI 
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/7.png)
+
