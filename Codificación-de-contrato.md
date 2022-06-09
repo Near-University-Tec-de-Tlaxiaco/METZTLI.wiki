@@ -1,3 +1,8 @@
+* ###  INTRODUCCIÓN 
+
+A medida que las criptomonedas y la tecnología blockchain se hicieron más populares, Bitcoin, Ethereum y otras redes empezaron a enfrentar desafíos de [escalabilidad](https://academy.binance.com/es/articles/blockchain-scalability-sidechains-and-payment-channels) debido a una mayor demanda. El creciente interés por las aplicaciones descentralizadas y los tokens no fungibles (NFT) hace que dichos desafíos sean particularmente notorios en la blockchain Ethereum. La red a menudo sufre elevados precios del gas y costos de transacción debido al gran tráfico, lo que puede resultar desalentador para muchos usuarios y desarrolladores. 
+A pesar de que hay varios equipos que exploran distintas soluciones de escalabilidad para redes blockchain, el equipo de NEAR Protocol (NEAR) está centrado en solventar las limitaciones a través del sharding.
+
 1. Para iniciar a desarrollar nuestro contrato inteligente debemos tener en cuenta que necesitamos algunos requerimientos muy importantes.
 Instalamos Ubuntu en nuestra maquina Windows para poder tener acceso a su consola y a si tener una mejor facilidad de trabajo.
 
