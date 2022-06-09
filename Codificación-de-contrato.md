@@ -160,8 +160,32 @@ Importamos la clase
 
 8. Si en dado caso nuestro producto que intentamos agregar al inventario no existe, procedemos a agregarlo a nuestra BlockChain.
 
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/39.png)
 
 9. Por ultimo para nuestros productos creamos un método que nos retorna un arreglo con todos sus productos, esto con el fin de poder obtener con un solo método los productos y así en un futuro en el FrontEnd consumirlos.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/40.png)
+
+* ### MÉTODOS CLIENTE
+
+1. Creamos un método para obtener un cliente en específico.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/41.png)
+
+2. Creamos un método para poder agregar un cliente, el cual se encarga de verificar si existe, en dado caso que no exista en nuestra BlockChain lo agrega automáticamente.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/41.png)
+
+* ### RESULTADOS 
+1. Código y documentación almacenada en GitHub.
+
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/42.png)
+
+* ### CONCLUSIÓN 
+
+Como conclusión final después del desarrollo de nuestro contrato inteligente, el cual consiste en una tienda Online que permitirá conectar a los vendedores Oaxqueños con el mundo de la BlockChain, el desarrollo de esta práctica fue sinceramente compleja para el equipo de desarrollo principalmente porque no se había trabajado con estas tecnologías, como por ejemplo TypeScript, se desconocía la sintaxis y la forma de trabajo y en cuento hablar de la tecnología NEAR es una tecnología nueva, posiblemente contábamos con los conocimientos básicos y la documentación pertinente pero el ponerlo a la práctica es algo diferente por lo cual fue un rato para el equipo pero al final del todo se cumplió con el objetivo establecido por el Sprint.
+Cada uno de los miembros del equipo aporto de sus conocimientos para lograr realizar un gran trabajo, principalmente aportaron con las ideas del esquema del desarrollo. Con la realización de esta práctica queda claro que el desarrollo Web3.0 en ciertos puntos tiene sus ventajas y desventajas, no es ni mejor ni peor, simplemente es otra forma de desarrollar software, y como programadores estamos satisfechos con nuestro trabajo en espera del siguiente Sprint para realizar las pruebas y realizar el deploy.
+
 
 
 
