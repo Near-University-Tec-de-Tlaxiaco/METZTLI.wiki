@@ -29,5 +29,5 @@ Instalamos Ubuntu en nuestra maquina Windows para poder tener acceso a su consol
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/9.png)
 
-*###  CODIFICACION 
+* ###  CODIFICACION 
 
