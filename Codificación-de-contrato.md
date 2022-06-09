@@ -28,3 +28,6 @@ Instalamos Ubuntu en nuestra maquina Windows para poder tener acceso a su consol
 7. Instalamos el plugin para poder trabajar con WebAssembly en Visual Studio Code 
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/9.png)
+
+*###  CODIFICACION 
+
