@@ -1,3 +1,6 @@
+link de nuestro diseño del mockup 
+> * https://www.figma.com/file/c5Sfw2oob62OwWSK6rMEZC/METZTLI?node-id=0%3A1
+
 - Una vez que el usuario agrega sus datos le dará en el botón de crear cuenta y
 una vez hecho eso lo mandara a la pantalla siguiente en donde el usuario se
 podrá dar cuenta que ya ha sido registrado dentro de nuestra plataforma.
