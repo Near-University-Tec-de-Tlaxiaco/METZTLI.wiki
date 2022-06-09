@@ -8,39 +8,39 @@ podrá dar cuenta que ya ha sido registrado dentro de nuestra plataforma.
 Al ejecutarlo, la primera ventana es la que se observa en la imagen, en la cual se
 empezara con el inicio de para empezar a crear la cuenta
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/3.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup1.png)
 
 Se procede a verificar con que vamos a vincular nuestra cuenta.
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/4.png)
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/5.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup2.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup3.png)
 
 Después de habernos registrado podremos observar un menú con las artesanías
 que tiene nuestra maqueta. De las cuales tiene ofertas, productos de cocina,
 decoración, ropa, juguetes y lo más buscado
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/2.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup4.png)
 
-DECORACION
+* ### DECORACIÓN
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/6.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup5.png)
 
-COCINA
+* ### COCINA
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/7.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup6.png)
 
-DIVERCION
+* ### DIVERSIÓN
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/8.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup7.png)
 
-MAS BUSCADO
+* ### MAS BUSCADO
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/9.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup8.png)
 
-OFERTAS DEL DIA 
+* ###OFERTAS DEL DIA 
 
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/10.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup9.png)
 
-ROPA
+* ###ROPA
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/11.png)
