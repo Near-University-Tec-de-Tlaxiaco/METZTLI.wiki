@@ -42,4 +42,4 @@ decoración, ropa, juguetes y lo más buscado
 
 * ### ROPA
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/9.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup9.png)
