@@ -20,59 +20,59 @@ cualquier otro recurso que pueda sernos de utilidad que nos bride el mockup.
 1. Para empezar a diseñar el prototipo de la aplicación a desarrollar, lo primero es
 ejecutar Figma, ya que es la herramienta que se utilizará para crear la maqueta.
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup%2014.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup%2014.png)
 
 2. Ahora empezamos a insertar los elementos necesarios en el diseño.
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup%2015.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup%2015.png)
 
 3. En este punto, ya tenemos la primera pantalla del proyecto, donde ya se
 insertaron elementos como son: rectángulos, texto e imágenes, dándoles un
 patrón de color. Esta pantalla funcionara como nuestro login para acceder a la
 página.
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup3.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup3.png)
 
 4. En esta pantalla de hizo el diseño en el cual consiste en seleccionar con que
 cuenta se va a vincular nuestra cuenta. Así como también que después de haber
 seleccionado como se vinculara enseguida nos saldrá otra página el cual pedirá
 un código para verificar la cuenta 
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup4.png)
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup5.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup4.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup5.png)
 
 5. Una vez que el usuario agrega sus datos le dará en el botón de crear cuenta y
 una vez hecho eso lo mandara a la pantalla siguiente en donde el usuario se
 podrá dar cuenta que ya ha sido registrado dentro de nuestra plataforma
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup1.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup1.png)
 
 6. Después de habernos registrado podremos observar un menú con las artesanías
 que tiene nuestra maqueta. De las cuales tiene ofertas, productos de cocina,
 decoración, ropa, juguetes y lo más buscado.
 
 * ### MENÚ
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup2.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup2.png)
 
 * ### OFERTA DEL DÍA 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup10.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup10.png)
 
 * ### COCINA
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup7.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup7.png)
 
  * ### DECORACIÓN  
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup6.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup6.png)
 
  * ### DIVESIÓN
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup8.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup8.png)
 
 * ### MÁS BUSCADO 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup9.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup9.png)
 
 * ### ROPA
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/mokup11.png)
+![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/mokup11.png)
 
 * ### link de nuestro diseño del mockup 
 > * https://www.figma.com/file/c5Sfw2oob62OwWSK6rMEZC/METZTLI?node-id=0%3A1
