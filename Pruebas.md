@@ -4,6 +4,7 @@
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/Screenshot_4016.png)
 
 2.-Abrimos nuestro proyecto 
+
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/Screenshot_4017.png)
 
 3.-Para realizar la práctica necesitamos crear una carpeta especial donde se realizarán las pruebas.
