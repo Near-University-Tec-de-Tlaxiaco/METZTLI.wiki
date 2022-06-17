@@ -2,6 +2,7 @@ Bienvenido a la wiki de este proyecto (información básica): Una tienda en lín
 
 
 [Hasta el momento tenemos el avance de tener codificado un contrato inteligente hecho para el funcionamiento de la tienda]
+
 Si deseas obtener más datos y ver detalles de cada especificación puedes echar un vistazo al índice que tienes a tu derecha. Una vez más, ¡BIENVENIDO!.
 
 
