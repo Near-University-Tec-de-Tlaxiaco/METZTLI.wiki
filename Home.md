@@ -1,5 +1,5 @@
-Bienvenido a la wiki de este proyecto: Una tienda en línea de artesanías llamada METZTLI. Aquí encontrarás información general acerca del mismo. Este proyecto nació como una idea en un proyecto escolar y se espera construirlo hasta llevarlo al plano real. Por el momento se tiene la información que presentamos aquí.
-
+Bienvenido a la wiki de este proyecto (información básica): Una tienda en línea de artesanías llamada METZTLI. Aquí encontrarás información general acerca del mismo. Este proyecto nació como una idea en un proyecto escolar y se espera construirlo hasta llevarlo al plano real. Por el momento se tiene la información que presentamos aquí.
+[Hasta el momento tenemos el avance de tener codificado un contrato inteligente hecho para el funcionamiento de la tienda]
 Si deseas obtener más datos y ver detalles de cada especificación puedes echar un vistazo al índice que tienes a tu derecha. Una vez más, ¡BIENVENIDO!.
 
 
