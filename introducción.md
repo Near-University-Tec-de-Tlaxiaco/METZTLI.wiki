@@ -6,3 +6,5 @@ Así como también tiene como finalidad dar mas oportunidades de trabajo a perso
 • Se busca ampliar la compra-venta de productos artesanales, promoviendo el turismo dentro de distintas regiones en el país, a través de una tienda en línea que propone otorgar bonificaciones de acuerdo a su ubicación.
 
 • Así como también aumentar el flujo de comercio dentro de los grupos artesanos que existen en las regiones étnicas mexicanas mediante un sistema de gestión de compras y ventas.
+
+Al implementar este proyecto se espera en general aumentar las ventas y reducir las transacciones injustas.
