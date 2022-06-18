@@ -1,4 +1,7 @@
 ##  PROCEDIMIENTO 
+
+Para la realización de las pruebas y desplegar el contrato inteligente tuvimos ciertas dificultades al momento intentar correr el código y que hiciera lo que debería hacer. Pero con la suficiente búsqueda de información y de ayuda, logramos realizar la tarea. A continuación se describirán los pasos seguidos.
+
 1.-Para iniciar a realizar nuestras pruebas abrimos nuestro editor de código favorito.
 
 ![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/Screenshot_4016.png)
