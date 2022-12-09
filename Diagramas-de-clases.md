@@ -1,6 +1,11 @@
-Para la creación de este diagrama de clases se tomaron en cuenta las necesidades de la página, las acciones y transacciones que realizará. El diagrama se hizo en el programa Architec.
+(DRS) - Documento de Requisitos del Sistema
 
-El proceso de creación se ha omitido, mostrando solamente el resultado obtenido. El diagrama de clases del cuál estaremos guiando el proyecto y el contrato inteligente.
+(DRA) - Documento Arquitectura de Software
 
+(CMMI) - Capability Maturity Model Integration
 
-![](https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/blob/main/imagen/diagrama%20de%20clases%20(1).png)
+(EDT) - Estructura de Descomposición del Trabajo
+
+(SonarCloud)- Es un servicio de análisis estático de código basado en la nube
+
+( TestRail)- Es una solución de gestión de casos de prueba para aseguramiento de la calidad y equipos de desarrollo
